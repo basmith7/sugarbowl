@@ -1,6 +1,6 @@
 {
   "name": "sugarbowl",
-  "version": "0.42.2",
+  "version": "0.42.3",
   "description": "The orchestration layer for agent skills.",
   "bin": {
     "sugarbowl": "bin/sugarbowl.js"

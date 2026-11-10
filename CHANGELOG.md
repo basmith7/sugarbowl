@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.42.3 (2026-11-10)
+
+- Live Agent Console: agents now take coffee breaks in the correct timezone.
+
 ## v0.42.2 (2026-11-03)
 
 - SkillMesh negotiation is 3x faster when agents agree, and 40% politer when they don't.
