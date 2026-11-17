@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.42.4 (2026-11-17)
+
+- Registry: 14 new skills, 2 removed for being too sweet.
+
 ## v0.42.3 (2026-11-10)
 
 - Live Agent Console: agents now take coffee breaks in the correct timezone.
