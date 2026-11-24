@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.42.5 (2026-11-24)
+
+- Hardened the zero-trust sandbox against spoon-based exfiltration.
+
 ## v0.42.4 (2026-11-17)
 
 - Registry: 14 new skills, 2 removed for being too sweet.
