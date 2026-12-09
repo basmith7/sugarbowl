@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.42.7 (2026-12-09)
+
+- Hardened the zero-trust sandbox against spoon-based exfiltration.
+
 ## v0.42.6 (2026-12-02)
 
 - @sugarbowl/cube-counter now counts partial cubes.
